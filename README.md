@@ -21,10 +21,10 @@ Know  **C** and **Python**
   <img align="right" src="./mai-food.gif" width="32%" alt="Ordering pasta in MAI Food and tracking the order from acceptance to pickup." />
 </a>
 
-<h3><a href="https://github.com/KirillBelianskiy/mai-stolovka"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./mai-food-logo.svg" />
-  <img src="./mai-food-logo-light.svg" width="32" height="32" align="absmiddle" alt="" />
-</picture> MAI Food</a></h3>
+<h3><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./mai-food-white.svg" />
+  <img src="./mai-food-charcoal.svg" width="32" height="32" align="absmiddle" alt="" />
+</picture> <a href="https://github.com/KirillBelianskiy/mai-stolovka">MAI Food</a></h3>
 
 <br />
 
