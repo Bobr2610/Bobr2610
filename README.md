@@ -21,7 +21,10 @@ Know  **C** and **Python**
   <img align="right" src="./mai-food.gif" width="32%" alt="Ordering pasta in MAI Food and tracking the order from acceptance to pickup." />
 </a>
 
-<h3><a href="https://github.com/KirillBelianskiy/mai-stolovka"><img src="./mai-food-logo.svg" width="32" height="32" align="absmiddle" alt="" /> MAI Food</a></h3>
+<h3><a href="https://github.com/KirillBelianskiy/mai-stolovka"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./mai-food-logo.svg" />
+  <img src="./mai-food-logo-light.svg" width="32" height="32" align="absmiddle" alt="" />
+</picture> MAI Food</a></h3>
 
 <br />
 
@@ -33,15 +36,19 @@ Cafeteria staff use the Kitchen dashboard to update the menu, manage pickup slot
 
 <br />
 
-**Tech stack**
+#### Tech stack
 
 **Frontend**<br />
-Next.js, React, TypeScript
+<img src="https://img.shields.io/badge/Next.js-202B40?style=flat&amp;logo=nextdotjs&amp;logoColor=FFFFFF" alt="Next.js" />
+<img src="https://img.shields.io/badge/React-202B40?style=flat&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/TypeScript-202B40?style=flat&amp;logo=typescript&amp;logoColor=60A5FA" alt="TypeScript" />
 
 **Backend**<br />
-Python, FastAPI, PostgreSQL
+<img src="https://img.shields.io/badge/Python-202B40?style=flat&amp;logo=python&amp;logoColor=FFD43B" alt="Python" />
+<img src="https://img.shields.io/badge/FastAPI-202B40?style=flat&amp;logo=fastapi&amp;logoColor=38D6BD" alt="FastAPI" />
+<img src="https://img.shields.io/badge/PostgreSQL-202B40?style=flat&amp;logo=postgresql&amp;logoColor=93C5FD" alt="PostgreSQL" />
 
 **Deployment**<br />
-Docker Compose
+<img src="https://img.shields.io/badge/Docker%20Compose-202B40?style=flat&amp;logo=docker&amp;logoColor=38BDF8" alt="Docker Compose" />
 
 <br clear="all" />
